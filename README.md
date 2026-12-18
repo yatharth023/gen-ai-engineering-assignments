@@ -1,0 +1,34 @@
+# AI Engineering Assignments
+
+A collection of independent Node.js + Express backend applications for the AI Engineering coursework. Each assignment lives in its own self-contained folder with its own `package.json`, `.env.example`, `README.md`, source code, and response screenshots.
+
+## Week 1 Assignments
+
+| # | Assignment | Folder | Difficulty | Primary Concept | Status |
+| - | ---------- | ------ | ---------- | --------------- | ------ |
+| 01 | AI Customer Support Assistant | [`week-1/01-customer-support`](./week-1/01-customer-support) | Easy | Gemini SDK | Completed |
+| 02 | AI Interview Feedback System | `week-1/02-interview-evaluator` | Easy–Medium | LangChain | Pending |
+| 03 | AI Career Research Assistant | `week-1/03-career-research` | Medium | Tavily | Pending |
+| 04 | AI University Helpdesk Agent | `week-1/04-university-helpdesk` | Medium | Custom tool | Pending |
+| 05 | AI Smart Expense Assistant | `week-1/05-expense-assistant` | Medium–Hard | Multiple custom tools | Pending |
+| 06 | AI Shopping Advisor and Market Comparison Agent | `week-1/06-shopping-advisor` | Hard | Internal + external tools | Pending |
+
+## Common Guidelines
+
+- Each assignment is an independent JavaScript + Express backend.
+- API keys are kept strictly in local `.env` files (ignored by Git). Only `.env.example` placeholders are committed.
+- Request bodies are validated before invoking any LLM or agent (`HTTP 400` on invalid input, `HTTP 502` on upstream failures or empty answers).
+- Successful responses return `HTTP 200` with a JSON object containing a non-empty `response` string.
+- Each assignment includes tested request screenshots (and terminal tool-execution logs for agent assignments) with no secrets or personal data.
+
+## Running an Assignment
+
+Navigate into the specific assignment folder and follow its `README.md`:
+
+```bash
+cd week-1/01-customer-support
+npm install
+cp .env.example .env
+# Add your API key(s) in .env
+npm start
+```

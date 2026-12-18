@@ -1,0 +1,25 @@
+{
+  "name": "ai-customer-support-assistant",
+  "version": "1.0.0",
+  "description": "Assignment 01 — AI Customer Support Assistant backend using Express, dotenv, and the native Google Gemini SDK (@google/genai).",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check:gemini": "node src/checkGemini.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "express",
+    "gemini",
+    "genai",
+    "customer-support"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0"
+  }
+}
