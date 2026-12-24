@@ -9,7 +9,7 @@ A collection of independent Node.js + Express backend applications for the AI En
 | 01 | AI Customer Support Assistant | [`week-1/01-customer-support`](./week-1/01-customer-support) | Easy | Gemini SDK | Completed |
 | 02 | AI Interview Feedback System | [`week-1/02-interview-evaluator`](./week-1/02-interview-evaluator) | Easy–Medium | LangChain | Completed |
 | 03 | AI Career Research Assistant | [`week-1/03-career-research`](./week-1/03-career-research) | Medium | Tavily | Completed |
-| 04 | AI University Helpdesk Agent | `week-1/04-university-helpdesk` | Medium | Custom tool | Pending |
+| 04 | AI University Helpdesk Agent | [`week-1/04-university-helpdesk`](./week-1/04-university-helpdesk) | Medium | Custom tool | Completed |
 | 05 | AI Smart Expense Assistant | `week-1/05-expense-assistant` | Medium–Hard | Multiple custom tools | Pending |
 | 06 | AI Shopping Advisor and Market Comparison Agent | `week-1/06-shopping-advisor` | Hard | Internal + external tools | Pending |
 
