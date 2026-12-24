@@ -1,0 +1,26 @@
+{
+  "name": "ai-interview-feedback-system",
+  "version": "1.0.0",
+  "description": "Assignment 02 — AI Interview Feedback System backend using Express, dotenv, LangChain, and @langchain/google.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "express",
+    "langchain",
+    "gemini",
+    "google",
+    "interview-evaluator"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/google": "^0.2.23",
+    "dotenv": "^16.6.1",
+    "express": "^5.3.0",
+    "langchain": "^1.6.14"
+  }
+}
