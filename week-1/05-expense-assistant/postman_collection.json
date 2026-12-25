@@ -1,0 +1,327 @@
+{
+  "info": {
+    "name": "Assignment 05 — AI Smart Expense Assistant",
+    "description": "Postman collection covering all acceptance tests, combined queries, error validation cases, and optional add_expense authorization flows.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    }
+  ],
+  "item": [
+    {
+      "name": "01 - Total Expenses",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"How much have I spent?\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/expenses/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "expenses",
+            "chat"
+          ]
+        }
+      }
+    },
+    {
+      "name": "02 - Food Category Expenses",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"How much did I spend on food?\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/expenses/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "expenses",
+            "chat"
+          ]
+        }
+      }
+    },
+    {
+      "name": "03 - Highest Spending Category",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"Which category is highest?\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/expenses/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "expenses",
+            "chat"
+          ]
+        }
+      }
+    },
+    {
+      "name": "04 - Remaining Budget",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"How much budget remains?\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/expenses/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "expenses",
+            "chat"
+          ]
+        }
+      }
+    },
+    {
+      "name": "05 - Proposed Purchase INR 8,000",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"Can I spend another INR 8,000?\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/expenses/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "expenses",
+            "chat"
+          ]
+        }
+      }
+    },
+    {
+      "name": "06 - Grounded Expense Reduction Suggestions",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"How can I reduce expenses?\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/expenses/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "expenses",
+            "chat"
+          ]
+        }
+      }
+    },
+    {
+      "name": "07 - Unknown Category (Rent)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"How much did I spend on rent?\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/expenses/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "expenses",
+            "chat"
+          ]
+        }
+      }
+    },
+    {
+      "name": "08 - Combined Multi-Tool Question",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"Where am I spending the most money and how much budget is left?\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/expenses/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "expenses",
+            "chat"
+          ]
+        }
+      }
+    },
+    {
+      "name": "09 - Paraphrased Combined Question",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"Tell me my top spending category, my food spend, and my remaining monthly balance.\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/expenses/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "expenses",
+            "chat"
+          ]
+        }
+      }
+    },
+    {
+      "name": "10 - Invalid Prompt (Empty String -> 400)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"   \"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/expenses/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "expenses",
+            "chat"
+          ]
+        }
+      }
+    },
+    {
+      "name": "11 - Optional Add Expense (Unauthorized Blocked)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"Add a food expense of INR 250\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/expenses/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "expenses",
+            "chat"
+          ]
+        }
+      }
+    },
+    {
+      "name": "12 - Optional Add Expense (Explicitly Authorized)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"Please record a food expense of INR 250\",\n  \"authorizeAddExpense\": true\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/expenses/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "expenses",
+            "chat"
+          ]
+        }
+      }
+    }
+  ]
+}

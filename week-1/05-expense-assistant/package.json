@@ -1,0 +1,29 @@
+{
+  "name": "ai-smart-expense-assistant",
+  "version": "1.0.0",
+  "description": "Assignment 05 — AI Smart Expense Assistant backend using Express, dotenv, LangChain, @langchain/google, and Zod.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "express",
+    "langchain",
+    "gemini",
+    "google",
+    "zod",
+    "expense-assistant",
+    "custom-tools"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/google": "^0.2.23",
+    "dotenv": "^16.6.1",
+    "express": "^5.3.0",
+    "langchain": "^1.6.14",
+    "zod": "^4.6.6"
+  }
+}
