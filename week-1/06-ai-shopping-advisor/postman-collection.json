@@ -1,0 +1,155 @@
+{
+  "info": {
+    "name": "Assignment 06 - AI Shopping Advisor",
+    "description": "Postman collection covering all 7 acceptance scenarios, optional bonus combined price, and HTTP 400 validation checks for POST /shopping/chat.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/health"
+      }
+    },
+    {
+      "name": "1. Price of MacBook Air",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"Price of MacBook Air?\"\n}"
+        },
+        "url": "{{baseUrl}}/shopping/chat"
+      }
+    },
+    {
+      "name": "2. Laptops under or equal to INR 60,000",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"Laptops under or equal to INR 60,000?\"\n}"
+        },
+        "url": "{{baseUrl}}/shopping/chat"
+      }
+    },
+    {
+      "name": "3. Is Dell Inspiron available?",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"Is Dell Inspiron available?\"\n}"
+        },
+        "url": "{{baseUrl}}/shopping/chat"
+      }
+    },
+    {
+      "name": "4. Recommend available 16GB laptop within INR 60,000",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"Recommend an available 16GB laptop within INR 60,000.\"\n}"
+        },
+        "url": "{{baseUrl}}/shopping/chat"
+      }
+    },
+    {
+      "name": "5. Compare ASUS Vivobook with online prices",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"Compare ASUS Vivobook with online prices.\"\n}"
+        },
+        "url": "{{baseUrl}}/shopping/chat"
+      }
+    },
+    {
+      "name": "6. Laptop and accessories within INR 60,000",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"Laptop and accessories within INR 60,000.\"\n}"
+        },
+        "url": "{{baseUrl}}/shopping/chat"
+      }
+    },
+    {
+      "name": "7. General knowledge - What is an operating system?",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"What is an operating system?\"\n}"
+        },
+        "url": "{{baseUrl}}/shopping/chat"
+      }
+    },
+    {
+      "name": "Bonus - Combined price with budget",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"What is the combined price of 1 ASUS Vivobook, 1 Logitech Mouse, and 1 Mechanical Keyboard against a budget of INR 60,000?\"\n}"
+        },
+        "url": "{{baseUrl}}/shopping/chat"
+      }
+    },
+    {
+      "name": "Validation - Empty prompt (400)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"   \"\n}"
+        },
+        "url": "{{baseUrl}}/shopping/chat"
+      }
+    },
+    {
+      "name": "Validation - Missing prompt (400)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": "{{baseUrl}}/shopping/chat"
+      }
+    },
+    {
+      "name": "Validation - Non-string prompt (400)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": 12345\n}"
+        },
+        "url": "{{baseUrl}}/shopping/chat"
+      }
+    }
+  ]
+}
