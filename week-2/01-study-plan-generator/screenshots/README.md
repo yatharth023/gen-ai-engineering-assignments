@@ -13,4 +13,3 @@ Save your sanitized screenshots here (no API keys, `.env` contents, MongoDB cred
 7. `07-validation-400.png` — **Postman / terminal** showing `HTTP 400` rejections (e.g., past deadline, `> 30` inclusive days, invalid `goalId`, or blank/`> 50,000`-char `generatedPlan`).
 8. `08-error-404-and-502.png` — **Postman / terminal** showing `HTTP 404` (unknown `goalId`) and `HTTP 502` (empty/failed Gemini response) with no leaked secrets or stack traces.
 9. `09-duplicate-confirm-409.png` *(bonus)* — **Postman / terminal** showing a repeated `POST /api/plans/confirm` with the same `previewId` returning `HTTP 409` (`DUPLICATE_CONFIRMATION`) and MongoDB still showing `1` document.
-10. `10-automated-tests.png` — **Terminal** output showing `node --test tests/studySchedule.test.js` (`11/11` passed) and `tests/plans.api.test.js` (`18/18` passed).
