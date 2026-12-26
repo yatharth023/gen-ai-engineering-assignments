@@ -13,6 +13,12 @@ A collection of independent Node.js + Express backend applications for the AI En
 | 05 | AI Smart Expense Assistant | [`week-1/05-expense-assistant`](./week-1/05-expense-assistant) | Medium–Hard | Multiple custom tools | Completed |
 | 06 | AI Shopping Advisor and Market Comparison Agent | [`week-1/06-shopping-advisor`](./week-1/06-shopping-advisor) | Hard | Internal + external tools | Completed |
 
+## Week 2 Assignments
+
+| # | Assignment | Folder | Primary Concept | Status |
+| - | ---------- | ------ | --------------- | ------ |
+| 01 | Personalized AI Study Plan Generator (StudyPilot AI) | [`week-2/01-study-plan-generator`](./week-2/01-study-plan-generator) | Preview → Edit → Confirm, UTC date math, optimistic locking (`409`), LangChain + Gemini | Completed |
+
 ## Common Guidelines
 
 - Each assignment is an independent JavaScript + Express backend.
