@@ -18,6 +18,7 @@ A collection of independent Node.js + Express backend applications for the AI En
 | # | Assignment | Folder | Primary Concept | Status |
 | - | ---------- | ------ | --------------- | ------ |
 | 01 | Personalized AI Study Plan Generator (StudyPilot AI) | [`week-2/01-study-plan-generator`](./week-2/01-study-plan-generator) | Preview → Edit → Confirm, UTC date math, optimistic locking (`409`), LangChain + Gemini | Completed |
+| 02 | AI Interview Preparation Workspace (PrepPilot AI) | [`week-2/02-ai-interview-workspace`](./week-2/02-ai-interview-workspace) | Question generation, answer evaluation rubrics (Conceptual/Coding), MongoDB history, LangChain + Gemini | Completed |
 
 ## Common Guidelines
 
