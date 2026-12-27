@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+client/.env
+client/.env.*
+!client/.env.example
+server/.env
+server/.env.*
+!server/.env.example
+
+# Build outputs
+dist/
+build/
+client/dist/
+client/build/
+
+# Logs and runtime files
+logs/
+*.log
+npm-debug.log*
+.DS_Store
+coverage/
