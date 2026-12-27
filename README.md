@@ -21,6 +21,12 @@ A collection of independent Node.js + Express backend applications for the AI En
 | 02 | AI Interview Preparation Workspace (PrepPilot AI) | [`week-2/02-ai-interview-workspace`](./week-2/02-ai-interview-workspace) | Question generation, answer evaluation rubrics (Conceptual/Coding), MongoDB history, LangChain + Gemini | Completed |
 | 03 | AI Project Submission Review Dashboard | [`week-2/03-ai-project-review-dashboard`](./week-2/03-ai-project-review-dashboard) | Instructor-in-the-loop Draft → Edit → Approve workflow (`409` duplicate lock), prompt-injection defense, MongoDB persistence, LangChain + Gemini | Completed |
 
+## Week 3 Assignments
+
+| # | Assignment | Folder | Primary Concept | Status |
+| - | ---------- | ------ | --------------- | ------ |
+| 01 | Memory-Enabled Coding Tutor | [`week-3/01-memory-enabled-tutor`](./week-3/01-memory-enabled-tutor) | Stateless vs. global array vs. native `Map` conversation memory, isolation by `conversationId`, clear endpoint (`204`), failure-safe turn storage, LangChain + Gemini | Completed |
+
 ## Common Guidelines
 
 - Each assignment is an independent JavaScript + Express backend.
