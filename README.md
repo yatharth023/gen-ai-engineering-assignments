@@ -26,6 +26,7 @@ A collection of independent Node.js + Express backend applications for the AI En
 | # | Assignment | Folder | Primary Concept | Status |
 | - | ---------- | ------ | --------------- | ------ |
 | 01 | Memory-Enabled Coding Tutor | [`week-3/01-memory-enabled-tutor`](./week-3/01-memory-enabled-tutor) | Stateless vs. global array vs. native `Map` conversation memory, isolation by `conversationId`, clear endpoint (`204`), failure-safe turn storage, LangChain + Gemini | Completed |
+| 02 | Multi-Conversation AI Chat UI | [`week-3/02-multi-conversation-chat-ui`](./week-3/02-multi-conversation-chat-ui) | Continuation of Assignment 01: React + Vite multi-chat UI, native `crypto.randomUUID()`, in-memory state only, safe async response routing, per-chat loading/error isolation, Vitest + RTL tests | Completed |
 
 ## Common Guidelines
 
